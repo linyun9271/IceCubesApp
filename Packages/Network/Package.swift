@@ -13,13 +13,11 @@ let package = Package(
       name: "Network",
       targets: ["Network"]),
   ],
-  dependencies: [
-    .package(url: "https://gitlab.com/mflint/HTML2Markdown", exact: "1.0.0")
-  ],
+  dependencies: [],
   targets: [
     .target(
       name: "Network",
-      dependencies: ["HTML2Markdown"]),
+      dependencies: []),
     .testTarget(
       name: "NetworkTests",
       dependencies: ["Network"]),
