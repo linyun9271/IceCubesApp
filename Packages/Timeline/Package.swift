@@ -17,6 +17,7 @@ let package = Package(
     .package(name: "Network", path: "../Network"),
     .package(name: "Models", path: "../Models"),
     .package(name: "Routeur", path: "../Routeur"),
+    .package(name: "Status", path: "../Status"),
     .package(url: "https://github.com/markiv/SwiftUI-Shimmer", exact: "1.1.0")
   ],
   targets: [
@@ -26,6 +27,7 @@ let package = Package(
         .product(name: "Network", package: "Network"),
         .product(name: "Models", package: "Models"),
         .product(name: "Routeur", package: "Routeur"),
+        .product(name: "Status", package: "Status"),
         .product(name: "Shimmer", package: "SwiftUI-Shimmer")
       ]),
     .testTarget(
@@ -33,3 +35,4 @@ let package = Package(
       dependencies: ["Timeline"]),
   ]
 )
+
