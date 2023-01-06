@@ -32,6 +32,7 @@ struct AddAccountView: View {
           .keyboardType(.URL)
           .textContentType(.URL)
           .textInputAutocapitalization(.never)
+          .autocorrectionDisabled()
           .focused($isInstanceURLFieldFocused)
         if let instanceFetchError {
           Text(instanceFetchError)
