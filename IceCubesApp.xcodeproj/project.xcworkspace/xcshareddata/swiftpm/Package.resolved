@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/Dean151/ButtonKit",
       "state" : {
-        "revision" : "5d049dec3ec474ea2ad79eb4acd066edeacb9953",
-        "version" : "0.6.1"
+        "revision" : "41e29c1c51ca21b250fbf92931f103e1302fe910",
+        "version" : "0.7.1"
       }
     },
     {
